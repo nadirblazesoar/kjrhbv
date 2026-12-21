@@ -1,0 +1,2377 @@
+{
+ "flags": [
+  {
+   "flag_id": "pin-to-cn:830317-2025",
+   "rule_id": "pin-to-cn",
+   "buyer": "Turun kaupunki",
+   "buyer_id": "0204819-8",
+   "what": "TAI vahtimestaripalvelut 1.3.2026 alkaen",
+   "signal": {
+    "date": "2025-12-15",
+    "source_type": "ted_prior_information",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/830317-2025",
+    "title": "Prior information notice 830317-2025",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Prior information notice 830317-2025, public 15.12.2025, announces this purchase.",
+   "expected_date": "2026-12-06",
+   "window_start": "2025-12-16",
+   "window_end": "2026-12-15",
+   "value_eur": null,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2026-10-07",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2026-10-22",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2026-12-06",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "proven",
+   "expected_basis": "≈ PIN + 356 d: the median lead of the 4 past PIN -> call hits (of 943) that came later than 348 d after the PIN (evidence/backtest-pin-to-cn-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "pin-to-cn:867531-2025",
+   "rule_id": "pin-to-cn",
+   "buyer": "HUS Group",
+   "buyer_id": "1567535-0",
+   "what": "REQUEST FOR INFORMATION: Incubator for HUS Pharmacy",
+   "signal": {
+    "date": "2025-12-30",
+    "source_type": "ted_prior_information",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/867531-2025",
+    "title": "Prior information notice 867531-2025",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Prior information notice 867531-2025, public 30.12.2025, announces this purchase.",
+   "expected_date": "2026-12-08",
+   "window_start": "2025-12-31",
+   "window_end": "2026-12-30",
+   "value_eur": null,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2026-10-09",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2026-10-24",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2026-12-08",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "proven",
+   "expected_basis": "≈ PIN + 343 d: the median lead of the 11 past PIN -> call hits (of 943) that came later than 333 d after the PIN (evidence/backtest-pin-to-cn-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:270812-2024",
+   "rule_id": "retender-title",
+   "buyer": "Pohjois-Karjalan hyvinvointialue",
+   "buyer_id": "3221317-4",
+   "what": "Puitesopimusjärjestely 1.3.2024 - 28.2.2027, Rakennesuunnittelu",
+   "signal": {
+    "date": "2024-05-07",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/270812-2024",
+    "title": "Award notice 270812-2024: contract ends 27.2.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 270812-2024, public 7.5.2024, states the contract ends 27.2.2027.",
+   "expected_date": "2026-12-13",
+   "window_start": "2026-06-02",
+   "window_end": "2027-05-28",
+   "value_eur": 400000.0,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2024-05-21",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2024-05-21",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2026-08-22",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2026-10-14",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2026-10-29",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2026-12-13",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 27.2.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:605903-2026",
+   "rule_id": "retender-title",
+   "buyer": "Huoltovarmuuskeskusvirasto",
+   "buyer_id": "0202419-6",
+   "what": "Toteutettavuustutkimus",
+   "signal": {
+    "date": "2026-09-02",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/605903-2026",
+    "title": "Award notice 605903-2026: contract ends 4.3.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 605903-2026, public 2.9.2026, states the contract ends 4.3.2027.",
+   "expected_date": "2026-12-18",
+   "window_start": "2026-06-07",
+   "window_end": "2027-06-02",
+   "value_eur": null,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2026-09-16",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2026-09-16",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2026-09-16",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2026-10-19",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2026-11-03",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2026-12-18",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 4.3.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "pin-to-cn:110018-2026",
+   "rule_id": "pin-to-cn",
+   "buyer": "Loimi-Hämeen Jätehuolto Oy",
+   "buyer_id": "1027700-3",
+   "what": "Jätelavahankinta",
+   "signal": {
+    "date": "2026-02-16",
+    "source_type": "ted_prior_information",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/110018-2026",
+    "title": "Prior information notice 110018-2026",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Prior information notice 110018-2026, public 16.2.2026, announces this purchase.",
+   "expected_date": "2026-12-31",
+   "window_start": "2026-02-17",
+   "window_end": "2027-02-16",
+   "value_eur": null,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2026-11-01",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2026-11-16",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2026-12-31",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "proven",
+   "expected_basis": "≈ PIN + 318 d: the median lead of the 40 past PIN -> call hits (of 943) that came later than 285 d after the PIN (evidence/backtest-pin-to-cn-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "pin-to-cn:152349-2026",
+   "rule_id": "pin-to-cn",
+   "buyer": "HUS Group",
+   "buyer_id": "1567535-0",
+   "what": "REQUEST FOR INFORMATION: ddPCR Instrument",
+   "signal": {
+    "date": "2026-03-05",
+    "source_type": "ted_prior_information",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/152349-2026",
+    "title": "Prior information notice 152349-2026",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Prior information notice 152349-2026, public 5.3.2026, announces this purchase.",
+   "expected_date": "2027-01-12",
+   "window_start": "2026-03-06",
+   "window_end": "2027-03-05",
+   "value_eur": null,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2026-11-13",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2026-11-28",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-01-12",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "proven",
+   "expected_basis": "≈ PIN + 313 d: the median lead of the 50 past PIN -> call hits (of 943) that came later than 268 d after the PIN (evidence/backtest-pin-to-cn-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:373295-2025",
+   "rule_id": "retender-title",
+   "buyer": "Ylöjärven kaupunki",
+   "buyer_id": "0158221-7",
+   "what": "Vuorentaustan koulu, Tornitien toimipiste, perusparannus ja laajennus, automaatiourakka",
+   "signal": {
+    "date": "2025-06-11",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/373295-2025",
+    "title": "Award notice 373295-2025: contract ends 29.3.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 373295-2025, public 11.6.2025, states the contract ends 29.3.2027.",
+   "expected_date": "2027-01-12",
+   "window_start": "2026-07-02",
+   "window_end": "2027-06-27",
+   "value_eur": 125880.0,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2025-06-25",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2025-06-25",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2026-09-21",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2026-11-13",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2026-11-28",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-01-12",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 29.3.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "pin-to-cn:259614-2026",
+   "rule_id": "pin-to-cn",
+   "buyer": "Pohjois-Savon hyvinvointialue",
+   "buyer_id": "3221316-6",
+   "what": "Tietopyyntö - Palvelusetelisääntökirjan kommentointi - Pohjois-Savon hyvinvointialue",
+   "signal": {
+    "date": "2026-04-16",
+    "source_type": "ted_prior_information",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/259614-2026",
+    "title": "Prior information notice 259614-2026",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Prior information notice 259614-2026, public 16.4.2026, announces this purchase.",
+   "expected_date": "2027-01-13",
+   "window_start": "2026-04-17",
+   "window_end": "2027-04-16",
+   "value_eur": null,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2026-11-14",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2026-11-29",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-01-13",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "proven",
+   "expected_basis": "≈ PIN + 272 d: the median lead of the 96 past PIN -> call hits (of 943) that came later than 226 d after the PIN (evidence/backtest-pin-to-cn-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "pin-to-cn:180584-2026",
+   "rule_id": "pin-to-cn",
+   "buyer": "HUS Group",
+   "buyer_id": "1567535-0",
+   "what": "REQUEST FOR INFORMATION: ANTIBODIES FOR FLOW CYTOMETRY",
+   "signal": {
+    "date": "2026-03-16",
+    "source_type": "ted_prior_information",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/180584-2026",
+    "title": "Prior information notice 180584-2026",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Prior information notice 180584-2026, public 16.3.2026, announces this purchase.",
+   "expected_date": "2027-01-14",
+   "window_start": "2026-03-17",
+   "window_end": "2027-03-16",
+   "value_eur": null,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2026-11-15",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2026-11-30",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-01-14",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "proven",
+   "expected_basis": "≈ PIN + 304 d: the median lead of the 58 past PIN -> call hits (of 943) that came later than 257 d after the PIN (evidence/backtest-pin-to-cn-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:784634-2025",
+   "rule_id": "retender-title",
+   "buyer": "Seinäjoen kaupunki",
+   "buyer_id": "0182398-1",
+   "what": "JÄLKI-ILMOITUS 25011 Kevyt polttoöljy (lämmitysöljy)",
+   "signal": {
+    "date": "2025-11-26",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/784634-2025",
+    "title": "Award notice 784634-2025: contract ends 31.3.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 784634-2025, public 26.11.2025, states the contract ends 31.3.2027.",
+   "expected_date": "2027-01-14",
+   "window_start": "2026-07-04",
+   "window_end": "2027-06-29",
+   "value_eur": 976410.0,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2025-12-10",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2025-12-10",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2026-09-23",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2026-11-15",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2026-11-30",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-01-14",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 31.3.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:816026-2026",
+   "rule_id": "retender-title",
+   "buyer": "HAUS kehittämiskeskus Oy",
+   "buyer_id": "1778388-1",
+   "what": "Sisäinen kilpailutus (DPS) ITIL® Foundation (Version 5) -koulutuspalvelu (2 pv)",
+   "signal": {
+    "date": "2026-11-24",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/816026-2026",
+    "title": "Award notice 816026-2026: contract ends 31.3.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 816026-2026, public 24.11.2026, states the contract ends 31.3.2027.",
+   "expected_date": "2027-01-14",
+   "window_start": "2026-07-04",
+   "window_end": "2027-06-29",
+   "value_eur": 10800.0,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2026-12-08",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2026-12-08",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2026-12-08",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2026-12-08",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2026-12-08",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-01-14",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 31.3.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "pin-to-cn:748467-2026",
+   "rule_id": "pin-to-cn",
+   "buyer": "Kiertokapula Oy",
+   "buyer_id": "0919068-0",
+   "what": "Kutsu markkinavuoropuheluun: Monilokero- ja tuulettuvat bioastiat",
+   "signal": {
+    "date": "2026-10-28",
+    "source_type": "ted_prior_information",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/748467-2026",
+    "title": "Prior information notice 748467-2026",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Prior information notice 748467-2026, public 28.10.2026, announces this purchase.",
+   "expected_date": "2027-01-29",
+   "window_start": "2026-10-29",
+   "window_end": "2027-10-28",
+   "value_eur": null,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2026-11-30",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2026-12-15",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-01-29",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "proven",
+   "expected_basis": "≈ PIN + 93 d: the median lead of the 877 past PIN -> call hits (of 943) that came later than 31 d after the PIN (evidence/backtest-pin-to-cn-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "pin-to-cn:695395-2026",
+   "rule_id": "pin-to-cn",
+   "buyer": "Kainuun hyvinvointialue",
+   "buyer_id": "3221331-8",
+   "what": "Kainuun keskussairaalan keskitetty ruoanjakelun kuljetusvaunujärjestelmän hankinta",
+   "signal": {
+    "date": "2026-10-08",
+    "source_type": "ted_prior_information",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/695395-2026",
+    "title": "Prior information notice 695395-2026",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Prior information notice 695395-2026, public 8.10.2026, announces this purchase.",
+   "expected_date": "2027-01-31",
+   "window_start": "2026-10-09",
+   "window_end": "2027-10-08",
+   "value_eur": null,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2026-12-02",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2026-12-17",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-01-31",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "proven",
+   "expected_basis": "≈ PIN + 115 d: the median lead of the 688 past PIN -> call hits (of 943) that came later than 51 d after the PIN (evidence/backtest-pin-to-cn-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "pin-to-cn:786552-2026",
+   "rule_id": "pin-to-cn",
+   "buyer": "Väylävirasto",
+   "buyer_id": "1010547-1",
+   "what": "Kutsu markkinavuoropuheluun: Radan- ja turvalaitteiden kunnossapito 2027-2032 kunnossapitoalue 8 (Ylä-savo)",
+   "signal": {
+    "date": "2026-11-12",
+    "source_type": "ted_prior_information",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/786552-2026",
+    "title": "Prior information notice 786552-2026",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Prior information notice 786552-2026, public 12.11.2026, announces this purchase.",
+   "expected_date": "2027-02-10",
+   "window_start": "2026-11-13",
+   "window_end": "2027-11-12",
+   "value_eur": null,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2026-12-12",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2026-12-27",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-02-10",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "proven",
+   "expected_basis": "≈ PIN + 90 d: the median lead of the 920 past PIN -> call hits (of 943) that came later than 16 d after the PIN (evidence/backtest-pin-to-cn-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:412473-2026",
+   "rule_id": "retender-title",
+   "buyer": "HAUS kehittämiskeskus Oy / Finnish Institute of Public Management",
+   "buyer_id": "1778388-1",
+   "what": "Procurement of content development, production and dissemination of innovation policy and finance topics for Africa Europe Digital Innovation Bridge (AEDIB 2.0) project.",
+   "signal": {
+    "date": "2026-06-16",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/412473-2026",
+    "title": "Award notice 412473-2026: contract ends 30.4.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 412473-2026, public 16.6.2026, states the contract ends 30.4.2027.",
+   "expected_date": "2027-02-13",
+   "window_start": "2026-08-03",
+   "window_end": "2027-07-29",
+   "value_eur": 140000.0,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2026-06-30",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2026-06-30",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2026-10-23",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2026-12-15",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2026-12-30",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-02-13",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 30.4.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:546591-2026",
+   "rule_id": "retender-title",
+   "buyer": "Stara (Helsingin kaupungin rakentamispalveluliikelaitos)",
+   "buyer_id": "0201256-6",
+   "what": "Hiekoitussepelin hankinta",
+   "signal": {
+    "date": "2026-08-06",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/546591-2026",
+    "title": "Award notice 546591-2026: contract ends 30.4.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 546591-2026, public 6.8.2026, states the contract ends 30.4.2027.",
+   "expected_date": "2027-02-13",
+   "window_start": "2026-08-03",
+   "window_end": "2027-07-29",
+   "value_eur": 800000.0,
+   "past_case_ids": [
+    "retender-482872-2024-248010-2025",
+    "retender-533050-2025-267626-2026"
+   ],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2026-08-20",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2026-08-20",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2026-10-23",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2026-12-15",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2026-12-30",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-02-13",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 30.4.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "pin-to-cn:813304-2026",
+   "rule_id": "pin-to-cn",
+   "buyer": "Väylävirasto",
+   "buyer_id": "1010547-1",
+   "what": "Kutsu markkinainfoon: Kt 67 & Vt 19 Kivisaari-Atria 1 vaihe, STKU",
+   "signal": {
+    "date": "2026-11-23",
+    "source_type": "ted_prior_information",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/813304-2026",
+    "title": "Prior information notice 813304-2026",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Prior information notice 813304-2026, public 23.11.2026, announces this purchase.",
+   "expected_date": "2027-02-18",
+   "window_start": "2026-11-24",
+   "window_end": "2027-11-23",
+   "value_eur": null,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2026-12-20",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-01-04",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-02-18",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "proven",
+   "expected_basis": "≈ PIN + 87 d: the median lead of the 942 past PIN -> call hits (of 943) that came later than 5 d after the PIN (evidence/backtest-pin-to-cn-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:682246-2025",
+   "rule_id": "retender-title",
+   "buyer": "Sansia Oy",
+   "buyer_id": "2364760-8",
+   "what": "Siirrettävät suun terveydenhuollon kontit, Pohjois-Karjalan hyvinvointialue",
+   "signal": {
+    "date": "2025-10-16",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/682246-2025",
+    "title": "Award notice 682246-2025: contract ends 14.5.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 682246-2025, public 16.10.2025, states the contract ends 14.5.2027.",
+   "expected_date": "2027-02-27",
+   "window_start": "2026-08-17",
+   "window_end": "2027-08-12",
+   "value_eur": 179800.0,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2025-10-30",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2025-10-30",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2026-11-06",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2026-12-29",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-01-13",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-02-27",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 14.5.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:404448-2025",
+   "rule_id": "retender-title",
+   "buyer": "Forum Virium Helsinki",
+   "buyer_id": "0830.256.454",
+   "what": "SPACE4Cities ­Pre-Commercial Procurement (PCP) Call for Tenders: opening satellite data for city planning",
+   "signal": {
+    "date": "2025-06-24",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/404448-2025",
+    "title": "Award notice 404448-2025: contract ends 30.5.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 404448-2025, public 24.6.2025, states the contract ends 30.5.2027.",
+   "expected_date": "2027-03-15",
+   "window_start": "2026-09-02",
+   "window_end": "2027-08-28",
+   "value_eur": null,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2025-07-08",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2025-07-08",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2026-11-22",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-01-14",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-01-29",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-03-15",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 30.5.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:570853-2026",
+   "rule_id": "retender-title",
+   "buyer": "Satakunnan hyvinvointialue",
+   "buyer_id": "3221304-3",
+   "what": "Keskitetyn ruokahuollon keittiölaitteet",
+   "signal": {
+    "date": "2026-08-18",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/570853-2026",
+    "title": "Award notice 570853-2026: contract ends 3.6.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 570853-2026, public 18.8.2026, states the contract ends 3.6.2027.",
+   "expected_date": "2027-03-19",
+   "window_start": "2026-09-06",
+   "window_end": "2027-09-01",
+   "value_eur": 738550.0,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2026-09-01",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2026-09-01",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2026-11-26",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-01-18",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-02-02",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-03-19",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 3.6.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:667353-2026",
+   "rule_id": "retender-title",
+   "buyer": "Fintraffic Meriliikenteenohjaus Oy",
+   "buyer_id": "2945246-5",
+   "what": "DGPS-järjestelmän huolto-, ylläpito- ja valvontapalvelut",
+   "signal": {
+    "date": "2026-09-29",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/667353-2026",
+    "title": "Award notice 667353-2026: contract ends 9.6.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 667353-2026, public 29.9.2026, states the contract ends 9.6.2027.",
+   "expected_date": "2027-03-25",
+   "window_start": "2026-09-12",
+   "window_end": "2027-09-07",
+   "value_eur": 325000.0,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2026-10-13",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2026-10-13",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2026-12-02",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-01-24",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-02-08",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-03-25",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 9.6.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:471316-2026",
+   "rule_id": "retender-title",
+   "buyer": "Valtion tieto- ja viestintätekniikkakeskus Valtori",
+   "buyer_id": "2574261-7",
+   "what": "Tietokoneet 2023-2027 (DPS) - Monitoimitietokoneet Valtorin asiakkaille",
+   "signal": {
+    "date": "2026-07-08",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/471316-2026",
+    "title": "Award notice 471316-2026: contract ends 30.6.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 471316-2026, public 8.7.2026, states the contract ends 30.6.2027.",
+   "expected_date": "2027-04-15",
+   "window_start": "2026-10-03",
+   "window_end": "2027-09-28",
+   "value_eur": 2000000.0,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2026-07-22",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2026-07-22",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2026-12-23",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-02-14",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-03-01",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-04-15",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 30.6.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:550762-2025",
+   "rule_id": "retender-title",
+   "buyer": "Raahen kaupunki",
+   "buyer_id": "1791817-6",
+   "what": "Raahen kantakaupungin palveluliikenne",
+   "signal": {
+    "date": "2025-08-22",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/550762-2025",
+    "title": "Award notice 550762-2025: contract ends 1.8.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 550762-2025, public 22.8.2025, states the contract ends 1.8.2027.",
+   "expected_date": "2027-05-17",
+   "window_start": "2026-11-04",
+   "window_end": "2027-10-30",
+   "value_eur": 459900.0,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2025-09-05",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2025-09-05",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2027-01-24",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-03-18",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-04-02",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-05-17",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 1.8.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:553346-2025",
+   "rule_id": "retender-title",
+   "buyer": "Tuomi Logistiikka Oy",
+   "buyer_id": "2292633-0",
+   "what": "Vastasyntyneiden elvytys- ja siirtopöydät / Jälki-ilmoitus",
+   "signal": {
+    "date": "2025-08-25",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/553346-2025",
+    "title": "Award notice 553346-2025: contract ends 22.8.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 553346-2025, public 25.8.2025, states the contract ends 22.8.2027.",
+   "expected_date": "2027-06-07",
+   "window_start": "2026-11-25",
+   "window_end": "2027-11-20",
+   "value_eur": 276000.0,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2025-09-08",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2025-09-08",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2027-02-14",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-04-08",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-04-23",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-06-07",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 22.8.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:653131-2026",
+   "rule_id": "retender-title",
+   "buyer": "Sansia Oy",
+   "buyer_id": "2364760-8",
+   "what": "Apuvälineet- valmisortoosit",
+   "signal": {
+    "date": "2026-09-22",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/653131-2026",
+    "title": "Award notice 653131-2026: contract ends 31.8.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 653131-2026, public 22.9.2026, states the contract ends 31.8.2027.",
+   "expected_date": "2027-06-16",
+   "window_start": "2026-12-04",
+   "window_end": "2027-11-29",
+   "value_eur": null,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2026-10-06",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2026-10-06",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2027-02-23",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-04-17",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-05-02",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-06-16",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 31.8.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:588600-2025",
+   "rule_id": "retender-title",
+   "buyer": "Teknologian tutkimuskeskus VTT Oy",
+   "buyer_id": "2647375-4",
+   "what": "GitLab Premium - ohjelmiston hankinta",
+   "signal": {
+    "date": "2025-09-09",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/588600-2025",
+    "title": "Award notice 588600-2025: contract ends 9.9.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 588600-2025, public 9.9.2025, states the contract ends 9.9.2027.",
+   "expected_date": "2027-06-25",
+   "window_start": "2026-12-13",
+   "window_end": "2027-12-08",
+   "value_eur": null,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2025-09-23",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2025-09-23",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2027-03-04",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-04-26",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-05-11",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-06-25",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 9.9.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:581134-2025",
+   "rule_id": "retender-title",
+   "buyer": "Helsingin kaupunki, kaupunkiympäristön toimiala",
+   "buyer_id": "0201256-6",
+   "what": "Rakennusten Lämpökuvauksen puitejärjestely sopimuskaudelle 2025 - 2027 (2027-2029)",
+   "signal": {
+    "date": "2025-09-05",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/581134-2025",
+    "title": "Award notice 581134-2025: contract ends 30.9.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 581134-2025, public 5.9.2025, states the contract ends 30.9.2027.",
+   "expected_date": "2027-07-16",
+   "window_start": "2027-01-03",
+   "window_end": "2027-12-29",
+   "value_eur": 600000.0,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2025-09-19",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2025-09-19",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2027-03-25",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-05-17",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-06-01",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-07-16",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 30.9.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:734860-2025",
+   "rule_id": "retender-title",
+   "buyer": "Vihdin kunta",
+   "buyer_id": "0131905-6",
+   "what": "Ulkokuntosalilaitteiden puitejärjestely Vihdin kunta",
+   "signal": {
+    "date": "2025-11-06",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/734860-2025",
+    "title": "Award notice 734860-2025: contract ends 14.10.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 734860-2025, public 6.11.2025, states the contract ends 14.10.2027.",
+   "expected_date": "2027-07-30",
+   "window_start": "2027-01-17",
+   "window_end": "2028-01-12",
+   "value_eur": null,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2025-11-20",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2025-11-20",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2027-04-08",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-05-31",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-06-15",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-07-30",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 14.10.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:701637-2026",
+   "rule_id": "retender-title",
+   "buyer": "Puolustusvoimat",
+   "buyer_id": "0952029-9",
+   "what": "Tilausajopalvelut 2021–2030, KAIPR Lomakuljetus 12B Kajaani - Varkaus, Diaari 11725",
+   "signal": {
+    "date": "2026-10-12",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/701637-2026",
+    "title": "Award notice 701637-2026: contract ends 31.10.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 701637-2026, public 12.10.2026, states the contract ends 31.10.2027.",
+   "expected_date": "2027-08-16",
+   "window_start": "2027-02-03",
+   "window_end": "2028-01-29",
+   "value_eur": 120000.0,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2026-10-26",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2026-10-26",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2027-04-25",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-06-17",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-07-02",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-08-16",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 31.10.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:759843-2025",
+   "rule_id": "retender-title",
+   "buyer": "Vantaan kaupunki",
+   "buyer_id": "0124610-9",
+   "what": "Jälki-ilmoitus / Luonnontieteiden opetusvälineiden hankinta Vantaan ja Kauniaisten kaupungeille",
+   "signal": {
+    "date": "2025-11-17",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/759843-2025",
+    "title": "Award notice 759843-2025: contract ends 5.11.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 759843-2025, public 17.11.2025, states the contract ends 5.11.2027.",
+   "expected_date": "2027-08-21",
+   "window_start": "2027-02-08",
+   "window_end": "2028-02-03",
+   "value_eur": null,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2025-12-01",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2025-12-01",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2027-04-30",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-06-22",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-07-07",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-08-21",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 5.11.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:7345-2024",
+   "rule_id": "retender-title",
+   "buyer": "Pohjois-Savon hyvinvointialue",
+   "buyer_id": "3221316-6",
+   "what": "Reagenssikasetit ajalla 12/2023–11/2027",
+   "signal": {
+    "date": "2024-01-05",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/7345-2024",
+    "title": "Award notice 7345-2024: contract ends 30.11.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 7345-2024, public 5.1.2024, states the contract ends 30.11.2027.",
+   "expected_date": "2027-09-15",
+   "window_start": "2027-03-05",
+   "window_end": "2028-02-28",
+   "value_eur": 240000.0,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2024-01-19",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2024-01-19",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2027-05-25",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-07-17",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-08-01",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-09-15",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 30.11.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:229525-2025",
+   "rule_id": "retender-title",
+   "buyer": "Suomen Erillisverkot Oy",
+   "buyer_id": "1552436-8",
+   "what": "Tehonsyöttöjärjestelmät",
+   "signal": {
+    "date": "2025-04-09",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/229525-2025",
+    "title": "Award notice 229525-2025: contract ends 19.12.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 229525-2025, public 9.4.2025, states the contract ends 19.12.2027.",
+   "expected_date": "2027-10-04",
+   "window_start": "2027-03-24",
+   "window_end": "2028-03-18",
+   "value_eur": 493590.0,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2025-04-23",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2025-04-23",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2027-06-13",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-08-05",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-08-20",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-10-04",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 19.12.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:158429-2025",
+   "rule_id": "retender-title",
+   "buyer": "Helsingin kaupungin rakentamispalveluliikelaitos Stara",
+   "buyer_id": "0201256-6",
+   "what": "Betoniputket ja -kaivot",
+   "signal": {
+    "date": "2025-03-11",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/158429-2025",
+    "title": "Award notice 158429-2025: contract ends 31.12.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 158429-2025, public 11.3.2025, states the contract ends 31.12.2027.",
+   "expected_date": "2027-10-16",
+   "window_start": "2027-04-05",
+   "window_end": "2028-03-30",
+   "value_eur": 600000.0,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2025-03-25",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2025-03-25",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2027-06-25",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-08-17",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-09-01",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-10-16",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 31.12.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:36217-2026",
+   "rule_id": "retender-title",
+   "buyer": "Oulun kaupunki",
+   "buyer_id": "0187690-1",
+   "what": "Ajanvarausjärjestelmä BusinessOulun työllisyyspalveluille",
+   "signal": {
+    "date": "2026-01-19",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/36217-2026",
+    "title": "Award notice 36217-2026: contract ends 31.12.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 36217-2026, public 19.1.2026, states the contract ends 31.12.2027.",
+   "expected_date": "2027-10-16",
+   "window_start": "2027-04-05",
+   "window_end": "2028-03-30",
+   "value_eur": 250000.0,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2026-02-02",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2026-02-02",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2027-06-25",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-08-17",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-09-01",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-10-16",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 31.12.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:4579-2026",
+   "rule_id": "retender-title",
+   "buyer": "HaminaKotka Satama Oy",
+   "buyer_id": "2380744-8",
+   "what": "Palovesipumppaamoiden ja -verkoston huolto ja kunnossapito",
+   "signal": {
+    "date": "2026-01-06",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/4579-2026",
+    "title": "Award notice 4579-2026: contract ends 31.12.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 4579-2026, public 6.1.2026, states the contract ends 31.12.2027.",
+   "expected_date": "2027-10-16",
+   "window_start": "2027-04-05",
+   "window_end": "2028-03-30",
+   "value_eur": 286477.52,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2026-01-20",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2026-01-20",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2027-06-25",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-08-17",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-09-01",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-10-16",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 31.12.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:614788-2026",
+   "rule_id": "retender-title",
+   "buyer": "Keski-Suomen hyvinvointialue",
+   "buyer_id": "3221318-2",
+   "what": "Kiinteistönhoitopalvelut Keski-Suomen hyvinvointialueen tiloissa Keskussairaalantie 40, 40630 Jyväskylä",
+   "signal": {
+    "date": "2026-09-07",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/614788-2026",
+    "title": "Award notice 614788-2026: contract ends 31.12.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 614788-2026, public 7.9.2026, states the contract ends 31.12.2027.",
+   "expected_date": "2027-10-16",
+   "window_start": "2027-04-05",
+   "window_end": "2028-03-30",
+   "value_eur": 120000.0,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2026-09-21",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2026-09-21",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2027-06-25",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-08-17",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-09-01",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-10-16",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 31.12.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:720535-2026",
+   "rule_id": "retender-title",
+   "buyer": "Satakunnan koulutuskuntayhtymä",
+   "buyer_id": "0203929-1",
+   "what": "Uusi sähkökäyttöinen kappaletavaranosturilla ja koukkulaitteella varustettu 4-akselinen kuorma-auto sekä 6-akselinen vaihtolavaperävaunu",
+   "signal": {
+    "date": "2026-10-19",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/720535-2026",
+    "title": "Award notice 720535-2026: contract ends 31.12.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 720535-2026, public 19.10.2026, states the contract ends 31.12.2027.",
+   "expected_date": "2027-10-16",
+   "window_start": "2027-04-05",
+   "window_end": "2028-03-30",
+   "value_eur": null,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2026-11-02",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2026-11-02",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2027-06-25",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-08-17",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-09-01",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-10-16",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 31.12.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:798675-2025",
+   "rule_id": "retender-title",
+   "buyer": "Jyväskylän seurakunta",
+   "buyer_id": "0208301-4",
+   "what": "Tekniset kiinteistönhuoltopalvelut",
+   "signal": {
+    "date": "2025-12-02",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/798675-2025",
+    "title": "Award notice 798675-2025: contract ends 31.12.2027",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 798675-2025, public 2.12.2025, states the contract ends 31.12.2027.",
+   "expected_date": "2027-10-16",
+   "window_start": "2027-04-05",
+   "window_end": "2028-03-30",
+   "value_eur": 599880.0,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2025-12-16",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2025-12-16",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2027-06-25",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-08-17",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-09-01",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-10-16",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 31.12.2027 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:209250-2026",
+   "rule_id": "retender-title",
+   "buyer": "HUS Kiinteistöt Oy",
+   "buyer_id": "3469557-6",
+   "what": "HUSK Maa-ainestoimitusten hankinta",
+   "signal": {
+    "date": "2026-03-26",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/209250-2026",
+    "title": "Award notice 209250-2026: contract ends 7.1.2028",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 209250-2026, public 26.3.2026, states the contract ends 7.1.2028.",
+   "expected_date": "2027-10-23",
+   "window_start": "2027-04-12",
+   "window_end": "2028-04-06",
+   "value_eur": null,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2026-04-09",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2026-04-09",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2027-07-02",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-08-24",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-09-08",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-10-23",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 7.1.2028 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  },
+  {
+   "flag_id": "retender-title:190308-2026",
+   "rule_id": "retender-title",
+   "buyer": "Pohjois-Karjalan hankintatoimi",
+   "buyer_id": "0242746-2",
+   "what": "Remonttitarvikkeet 2026-2028 (2028-2030), Joensuun Ellin Kodit Oy",
+   "signal": {
+    "date": "2026-03-19",
+    "source_type": "ted_award_notice",
+    "source_url": "https://ted.europa.eu/en/notice/-/detail/190308-2026",
+    "title": "Award notice 190308-2026: contract ends 31.1.2028",
+    "quote": null,
+    "quote_verified": null
+   },
+   "basis": "Award notice 190308-2026, public 19.3.2026, states the contract ends 31.1.2028.",
+   "expected_date": "2027-11-16",
+   "window_start": "2027-05-06",
+   "window_end": "2028-04-30",
+   "value_eur": null,
+   "past_case_ids": [],
+   "playbook": [
+    {
+     "step": "Request the current contract, award decision and comparison table",
+     "due": "2026-04-02",
+     "legal_basis": "julkisuuslaki § 14: decision within 2 weeks; not available from municipal companies (hankintalaki § 138)"
+    },
+    {
+     "step": "Set a Hilma alert on this buyer and check its procurement plan",
+     "due": "2026-04-02",
+     "legal_basis": "public notices"
+    },
+    {
+     "step": "Watch for the market consultation or PIN and register when it opens",
+     "due": "2027-07-26",
+     "legal_basis": "hankintalaki § 65: open to all suppliers"
+    },
+    {
+     "step": "Answer the RFI or comment on the draft documents",
+     "due": "2027-09-17",
+     "legal_basis": "§ 65; equal treatment, no private spec previews (§ 81(1)(11))"
+    },
+    {
+     "step": "Line up references and partners",
+     "due": "2027-10-02",
+     "legal_basis": ""
+    },
+    {
+     "step": "Bid / no-bid when the call is published",
+     "due": "2027-11-16",
+     "legal_basis": ""
+    }
+   ],
+   "crm": {
+    "status": "none",
+    "stage": null,
+    "deal_url": null,
+    "error": null,
+    "pushed_at": null
+   },
+   "computed_at": "2026-11-28",
+   "tier": "watch",
+   "expected_basis": "Window only, no proven timing (the rule does not beat chance on when). ≈ stated end 31.1.2028 -76 d: the median of the rule's 46 past hits (evidence/backtest-retender-variants-2026-11-28/cases.json)."
+  }
+ ]
+}

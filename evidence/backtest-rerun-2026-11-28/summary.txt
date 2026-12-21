@@ -1,0 +1,75 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+run_at 2026-11-28T17:34:53
+command .venv/Scripts/python.exe -I scripts/backtest/rerun.py
+
+signals (FI award notices 2023-2026, real title, procedure ['comp-dial', 'neg-w-call', 'open', 'restricted']): {'normal': 8262, 'failed': 2643, 'single-bid': 2029}
+CN observation 2023-10-01 .. 2026-11-27; hit = similar CN (Jaccard >= 0.5) from the same buyer, other procedure
+
+window +1..+365 days after the award notice  (primary)
+failed/365d/all                                n= 1627  hits  795 =  48.9%  control   497.5 =  30.6% [454-543]  lift 1.60  draws>=hits 0/1000  median lead 16
+failed/365d/2023-24                            n=  908  hits  455 =  50.1%  control   232.7 =  25.6% [202-271]  lift 1.96  draws>=hits 0/1000  median lead 16
+failed/365d/2025-26                            n=  719  hits  340 =  47.3%  control   265.1 =  36.9% [235-296]  lift 1.28  draws>=hits 0/1000  median lead 14.0
+single-bid/365d/all                            n= 1193  hits   96 =   8.1%  control   145.4 =  12.2% [121-172]  lift 0.66  draws>=hits 1000/1000  median lead 177.5
+single-bid/365d/2023-24                        n=  577  hits   54 =   9.4%  control    66.0 =  11.4% [52-83]  lift 0.82  draws>=hits 998/1000  median lead 177.5
+single-bid/365d/2025-26                        n=  616  hits   42 =   6.8%  control    79.3 =  12.9% [63-105]  lift 0.53  draws>=hits 1000/1000  median lead 189.0
+failed+single/365d/all                         n= 2820  hits  891 =  31.6%  control   642.8 =  22.8% [596-700]  lift 1.39  draws>=hits 0/1000  median lead 18
+failed+single/365d/2023-24                     n= 1485  hits  509 =  34.3%  control   298.0 =  20.1% [256-341]  lift 1.71  draws>=hits 0/1000  median lead 20
+failed+single/365d/2025-26                     n= 1335  hits  382 =  28.6%  control   344.2 =  25.8% [300-380]  lift 1.11  draws>=hits 0/1000  median lead 18.0
+normal/365d/all                                n= 4904  hits  409 =   8.3%  control   595.3 =  12.1% [546-662]  lift 0.69  draws>=hits 1000/1000  median lead 156
+normal/365d/2023-24                            n= 2373  hits  191 =   8.1%  control   226.7 =   9.6% [198-258]  lift 0.84  draws>=hits 1000/1000  median lead 153
+normal/365d/2025-26                            n= 2531  hits  218 =   8.6%  control   367.9 =  14.5% [325-401]  lift 0.59  draws>=hits 1000/1000  median lead 156.0
+
+window +1..+180 days after the award notice
+failed/180d/all                                n= 2136  hits  953 =  44.6%  control   361.0 =  16.9% [312-408]  lift 2.64  draws>=hits 0/1000  median lead 15
+failed/180d/2023-24                            n=  908  hits  422 =  46.5%  control   134.4 =  14.8% [105-164]  lift 3.14  draws>=hits 0/1000  median lead 15.0
+failed/180d/2025-26                            n= 1228  hits  531 =  43.2%  control   225.8 =  18.4% [190-272]  lift 2.35  draws>=hits 0/1000  median lead 15
+single-bid/180d/all                            n= 1634  hits   62 =   3.8%  control   106.6 =   6.5% [85-128]  lift 0.58  draws>=hits 1000/1000  median lead 53.5
+single-bid/180d/2023-24                        n=  577  hits   27 =   4.7%  control    41.7 =   7.2% [26-57]  lift 0.65  draws>=hits 999/1000  median lead 75
+single-bid/180d/2025-26                        n= 1057  hits   35 =   3.3%  control    64.9 =   6.1% [45-85]  lift 0.54  draws>=hits 1000/1000  median lead 41
+failed+single/180d/all                         n= 3770  hits 1015 =  26.9%  control   467.2 =  12.4% [406-524]  lift 2.17  draws>=hits 0/1000  median lead 16
+failed+single/180d/2023-24                     n= 1485  hits  449 =  30.2%  control   176.4 =  11.9% [146-207]  lift 2.55  draws>=hits 0/1000  median lead 16
+failed+single/180d/2025-26                     n= 2285  hits  566 =  24.8%  control   291.5 =  12.8% [250-342]  lift 1.94  draws>=hits 0/1000  median lead 16.0
+normal/180d/all                                n= 6567  hits  323 =   4.9%  control   492.5 =   7.5% [428-545]  lift 0.66  draws>=hits 1000/1000  median lead 76
+normal/180d/2023-24                            n= 2373  hits  110 =   4.6%  control   143.9 =   6.1% [119-176]  lift 0.76  draws>=hits 1000/1000  median lead 101.5
+normal/180d/2025-26                            n= 4194  hits  213 =   5.1%  control   348.6 =   8.3% [307-390]  lift 0.61  draws>=hits 1000/1000  median lead 64
+
+window +1..+60 days after the award notice
+failed/60d/all                                 n= 2458  hits  862 =  35.1%  control   154.4 =   6.3% [119-194]  lift 5.58  draws>=hits 0/1000  median lead 11.0
+failed/60d/2023-24                             n=  908  hits  350 =  38.6%  control    53.4 =   5.9% [30-76]  lift 6.56  draws>=hits 0/1000  median lead 11.0
+failed/60d/2025-26                             n= 1550  hits  512 =  33.0%  control   101.0 =   6.5% [78-136]  lift 5.07  draws>=hits 0/1000  median lead 10.0
+single-bid/60d/all                             n= 1893  hits   35 =   1.8%  control    50.2 =   2.6% [28-69]  lift 0.70  draws>=hits 996/1000  median lead 28
+single-bid/60d/2023-24                         n=  577  hits   12 =   2.1%  control    17.3 =   3.0% [7-29]  lift 0.69  draws>=hits 952/1000  median lead 25.5
+single-bid/60d/2025-26                         n= 1316  hits   23 =   1.8%  control    33.1 =   2.5% [18-50]  lift 0.69  draws>=hits 987/1000  median lead 29
+failed+single/60d/all                          n= 4351  hits  897 =  20.6%  control   204.3 =   4.7% [152-243]  lift 4.39  draws>=hits 0/1000  median lead 11
+failed+single/60d/2023-24                      n= 1485  hits  362 =  24.4%  control    70.7 =   4.8% [49-95]  lift 5.12  draws>=hits 0/1000  median lead 12.0
+failed+single/60d/2025-26                      n= 2866  hits  535 =  18.7%  control   134.0 =   4.7% [106-172]  lift 3.99  draws>=hits 0/1000  median lead 11
+normal/60d/all                                 n= 7714  hits  158 =   2.1%  control   247.8 =   3.2% [204-291]  lift 0.64  draws>=hits 1000/1000  median lead 20.0
+normal/60d/2023-24                             n= 2373  hits   29 =   1.2%  control    64.0 =   2.7% [42-86]  lift 0.45  draws>=hits 1000/1000  median lead 19
+normal/60d/2025-26                             n= 5341  hits  129 =   2.4%  control   183.3 =   3.4% [142-221]  lift 0.70  draws>=hits 1000/1000  median lead 20
+
+failed: hit rate 48.9% vs normal awards 8.3% -> 5.86x the base rate
+single-bid: hit rate 8.1% vs normal awards 8.3% -> 0.97x the base rate
+failed+single: hit rate 31.6% vs normal awards 8.3% -> 3.79x the base rate
+failed hits by stated reason (BT-144): {'other': 172, 'chan-need': 48, 'tch-pr-error': 352, 'no-rece': 58, 'all-rej': 51, 'one-admis': 45, 'ins-fund': 20, 'rev-buyer': 22, 'rev-body': 5, 'no-signed': 1}
+failed/365d lead (failure notice -> re-run CN): deciles [2, 4, 6, 11, 16, 22, 36, 73, 145]; >= 30 d: 264, >= 60 d: 178, >= 90 d: 137 of 795
+  median lead by reason: tch-pr-error 14.0 d (n=352), other 14.5 d (n=172), no-rece 59.0 d (n=58), all-rej 27 d (n=51), chan-need 19.5 d (n=48), one-admis 15 d (n=45), (none) 13.5 d (n=44), rev-buyer 25.5 d (n=22), ins-fund 24.0 d (n=20), rev-body 56 d (n=5), no-signed 1 d (n=1)
+failed signals whose similar CN came 0-120 d BEFORE the failure notice: 387/1627
+failed (+1..+60 d window): 862 hits; a similar earlier notice came first in 20; signal earlier than Viran's first notice of the re-run: median 10.0 d
+single-bid (+1..+60 d window): 35 hits; a similar earlier notice came first in 3; signal earlier than Viran's first notice of the re-run: median 27 d
+
+top dated cases (signal public on X -> tender published on Y):
+  failed     2025-11-27  788871-2025 -> 2026-11-26  824333-2026 lead  364d sim 1.00 tch-pr-error | ['Pirkanmaan hyvinvointialue / Pela | Paloveneet
+  failed     2024-01-08   11255-2024 -> 2024-12-23  791579-2024 lead  350d sim 1.00 tch-pr-error | ['Väylävirasto'] | Ratatöiden rakennuttamispalveluiden puitejärjestel
+  failed     2024-10-04  599575-2024 -> 2025-09-18  612005-2025 lead  349d sim 1.00 other | ['Heinolan kaupunki'] | Aluevalaistuksen huolto, ylläpito ja rakentaminen 
+  failed     2025-05-07  292383-2025 -> 2026-04-17  263214-2026 lead  345d sim 1.00 rev-body | ['Stara (Helsingin kaupungin rakent | Monivuotiset kasvit
+  failed     2024-08-01  463089-2024 -> 2025-06-13  382443-2025 lead  316d sim 1.00 one-admis | ['Espoon kaupunki'] | Tapiolan uimahallin peruskorjaus ja laajennus, ved
+  failed     2025-03-28  201672-2025 -> 2026-02-06   88150-2026 lead  315d sim 1.00 other | ['Metsähallitus Metsätalous Oy'] | Kivennäismaiden lannoitteiden hankinta vuodelle 20
+  failed     2024-11-22  713495-2024 -> 2025-09-23  622637-2025 lead  305d sim 1.00 all-rej | ['Puolustusvoimien logistiikkalaito | Battery charging system for BB-2590 type lithium b
+  failed     2024-01-17   32087-2024 -> 2024-11-08  681838-2024 lead  296d sim 1.00 all-rej | ['Poliisihallitus', 'Tulli', 'Rajav | Ballistiset suojakilvet
+  failed     2025-06-18  394665-2025 -> 2026-04-02  229897-2026 lead  288d sim 1.00 all-rej | ['Seinäjoen kaupunki'] | 25132 Perintäpalvelut
+  failed     2025-03-10  153177-2025 -> 2025-12-15  831427-2025 lead  280d sim 1.00 no-rece | ['Metsähallitus Metsätalous Oy'] | Maanmuokkaus-, kunnostusojitus- ja soiden ennallis
+  failed     2024-09-20  567950-2024 -> 2025-06-16  385890-2025 lead  269d sim 1.00 other | ['Raahen kaupunki'] | Katujen ja hulevesiviemäreiden rakennussuunnittelu
+  failed     2024-04-18  229268-2024 -> 2025-01-08    8017-2025 lead  265d sim 1.00 no-rece | ['Luonnonvarakeskus'] | Valtakunnan metsien inventointi (VMI) - koealojen 
+  failed     2024-12-16  768694-2024 -> 2025-09-03  574161-2025 lead  261d sim 1.00 chan-need | ['Itä-Uudenmaan hyvinvointialue'] | Itä-Uudenmaan hyvinvointialueen öljyntorjunta-alus
+  failed     2025-03-28  199849-2025 -> 2025-12-11  822488-2025 lead  258d sim 1.00 other | ['Metsähallitus Metsätalous Oy'] | Turvemaiden tuhkalannoitteiden ja levityspalvelun 
+  failed     2024-02-20  104741-2024 -> 2024-10-23  643195-2024 lead  246d sim 1.00 all-rej | ['Helsingin kaupungin asunnot Oy'] | Ostolaskuoperaattorin hankinta palveluna

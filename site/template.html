@@ -1,0 +1,115 @@
+<!-- 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Argmax · Pre-tender signals</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230b5d45'/%3E%3Ctext x='8' y='12.5' font-family='Arial,sans-serif' font-size='12' font-weight='700' text-anchor='middle' fill='%23FFFFFF'%3EA%3C/text%3E%3C/svg%3E">
+<style>{{STYLE}}</style>
+</head>
+<body>
+<div class="app" id="app">
+  <header class="topbar">
+    <span class="product">Argmax <span class="product-sub">· Pre-tender signals</span></span>
+    <nav class="tabs" aria-label="Views">
+      <a class="tab" id="tab-proof" href="#proof">Proof</a>
+      <a class="tab" id="tab-upcoming" href="#upcoming">Upcoming</a>
+      <a class="tab" id="tab-live" href="#live">Live agent</a>
+    </nav>
+    <span class="asof" id="asof"></span>
+    <form class="check-top" id="check-form-top" autocomplete="off" novalidate hidden>
+      <input class="check-top-input" id="check-input-top" type="text" spellcheck="false" placeholder="Check a tender: 267626-2026" aria-label="Check a tender">
+    </form>
+  </header>
+
+  <main class="content" id="content">
+    <section class="view proof" id="view-proof" aria-label="Proof">
+      <div class="p-wrap">
+        <h1 class="p-head" id="headline">{{HEADLINE}}</h1>
+        <p class="p-sub" id="p-sub"></p>
+        <div class="hero">
+          <div class="hero-case" id="hero-case"></div>
+          <div class="hero-contrast" id="hero-contrast"></div>
+        </div>
+        <form class="check-band" id="check-form" autocomplete="off" novalidate>
+          <div class="cb-text">
+            <label class="cb-title" for="check-input">Check any Finnish tender: would we have seen it coming?</label>
+            <p class="cb-sub">Paste a TED or Hilma notice number. You get the public signal that came first, its date and the buyer's own words, or why nothing did.</p>
+          </div>
+          <div class="cb-act">
+            <div class="cb-field">
+              <input class="check-input" id="check-input" type="text" spellcheck="false" placeholder="267626-2026" aria-describedby="check-error">
+              <button class="cb-btn" type="submit">Check</button>
+            </div>
+            <div class="cb-row">
+              <button class="textbtn" type="button" id="random">Random tender from Viran's set ›</button>
+              <button class="textbtn" type="button" id="caught">Try one we caught ›</button>
+              <p class="check-error" id="check-error" hidden>Use a TED number like 267626-2026</p>
+            </div>
+          </div>
+        </form>
+        <div class="p-rules">
+          <div class="p-rules-head"><h2>Rules that beat chance</h2><span class="muted small" id="p-rules-note"></span></div>
+          <div id="proof-rules" role="list"></div>
+          <div id="entries"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view live" id="view-live" aria-label="Live agent" hidden>
+      <div class="live-body" id="live-body"></div>
+    </section>
+
+    <section class="view upcoming" id="view-upcoming" aria-label="Upcoming" hidden>
+      <div class="up-head">
+        <select class="select seg-select" id="segment" aria-label="Supplier segment" hidden></select>
+        <p class="figures" id="figures">{{FIGURES}}</p>
+        <p class="figures" id="seg-line" hidden></p>
+      </div>
+      <div class="filters" id="filters">
+        <input class="search" id="search" type="search" placeholder="Buyer, title or Y-tunnus" aria-label="Search flags">
+        <div class="chips" role="group" aria-label="Rule strength">
+          <button class="chip" type="button" data-tier="proven">Proven rules</button>
+          <button class="chip" type="button" data-tier="watch">Watch list</button>
+          <button class="chip" type="button" data-tier="all">All</button>
+        </div>
+        <div class="chips" role="group" aria-label="Window">
+          <button class="chip" type="button" data-window="90">90 days</button>
+          <button class="chip" type="button" data-window="182">6 months</button>
+          <button class="chip" type="button" data-window="365">12 months</button>
+        </div>
+        <button class="chip" type="button" id="uncontested" aria-pressed="false" hidden>Uncontested last time</button>
+        <select class="select" id="rule-filter" aria-label="Rule"></select>
+        <span class="filter-note" id="filter-note"></span>
+        <span class="count" id="flag-count"></span>
+      </div>
+      <div class="inhouse-strip" id="inhouse-upcoming" hidden></div>
+      <div class="scroll queue" id="flags-scroll">
+        <table class="tbl flags" id="flags"></table>
+        <div class="empty" id="flags-empty" hidden></div>
+        <button class="btn more" type="button" id="flags-more" hidden></button>
+      </div>
+    </section>
+
+    <aside class="panel" id="panel" hidden aria-label="Detail">
+      <div class="panel-head">
+        <button class="textbtn back" type="button" id="panel-back">← Back</button>
+        <div class="panel-titles">
+          <span class="panel-kind" id="panel-kind"></span>
+          <h2 class="panel-title" id="panel-title"></h2>
+        </div>
+        <button class="close" type="button" id="panel-close" aria-label="Close">×</button>
+      </div>
+      <div class="panel-stale" id="panel-stale" hidden></div>
+      <div class="panel-body" id="panel-body"></div>
+    </aside>
+  </main>
+</div>
+<script type="application/json" id="data">{{DATA}}</script>
+<script>{{APP}}</script>
+</body>
+</html>
